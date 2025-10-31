@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style9.css" />
+</head>
+<body>
+  <h1 class="title">My Image Gallery</h1>
+
+  <!-- Category Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="animals">Animals</button>
+  </div>
+
+  <!-- Image Gallery Grid -->
+  <div class="gallery">
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/id/1018/400/300" alt="Nature 1" />
+    </div>
+    <div class="image" data-category="city">
+      <img src="https://picsum.photos/id/1025/400/300" alt="City 1" />
+    </div>
+    <div class="image" data-category="animals">
+      <img src="https://picsum.photos/id/1074/400/300" alt="Animal 1" />
+    </div>
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/id/1041/400/300" alt="Nature 2" />
+    </div>
+    <div class="image" data-category="city">
+      <img src="https://picsum.photos/id/1035/400/300" alt="City 2" />
+    </div>
+    <div class="image" data-category="animals">
+      <img src="https://picsum.photos/id/237/400/300" alt="Animal 2" />
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+
+  <script src="script9.js"></script>
+</body>
+</html>
